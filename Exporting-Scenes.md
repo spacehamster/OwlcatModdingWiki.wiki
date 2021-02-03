@@ -6,7 +6,7 @@ Steps:
 * Export the scene via [utinyripper](https://github.com/mafaca/UtinyRipper)
 * Grab the [utinyripper Exporter](https://github.com/spacehamster/UtinyRipperExporter)
 
-* (In a command prompt) - run `extract --g "C:\Program Files (x86)\Steam\steamapps\common\Pathfinder Kingmaker\Kingmaker_Data" -o C:\KingmakerExport (path will need to be changed based on where your Kingmaker or Wrath folder is)
+* (In a command prompt) - run `extract --g "C:\Program Files (x86)\Steam\steamapps\common\Pathfinder Kingmaker\Kingmaker_Data" -o C:\KingmakerExport` (path will need to be changed based on where your Kingmaker or Wrath folder is)
 
 Theres two main reasons to use the exporter which is a basic CLI wrapper around UtinyRipper
 1. utinyripper exports invalid shaders, so the exporter creates dummy shades instead
