@@ -2,7 +2,7 @@
 
 Modding Kingmaker is primary done by creating .dll libraries written in the C# programming language. It is recommended that you familiarize yourself with the basics of C# before beginning. Some tutorials are [here](https://docs.microsoft.com/en-us/dotnet/csharp/tutorials/) and [here](https://www.tutorialspoint.com/csharp/index.htm).
 
-The general workflow for modding is to inspect the game code using dnSpy to find the code you wish to modify, create a C# library that hooks into the game, and makes the desired changes. Unity Mod Manager is used to load libraries into the game at start up, and Harmony is used to modify the behaviour of methods.
+The general workflow for modding is to inspect the game code using [dnSpy](https://github.com/dnSpy/dnSpy) to find the code you wish to modify, create a C# library that hooks into the game, and makes the desired changes. Unity Mod Manager is used to load libraries into the game at start up, and [Harmony](https://harmony.pardeike.net/) is used to modify the behaviour of methods.
 
 The game uses a blueprint system to store data about game mechanics. Most mechanics, such as classes, abilities, dialogue, kingdom events, units, items, etc use the blueprint system. Blueprints use a form of entity component system, were blueprints are containers that hold components which contain data about different features. As blueprints are stored in a proprietary unity file format, the main ways of viewing the data are with the [blueprint dump](https://github.com/spacehamster/KingmakerDataminer/releases/tag/blueprints) or the [data viewer](https://www.nexusmods.com/pathfinderkingmaker/mods/106).
 
