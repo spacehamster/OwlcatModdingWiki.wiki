@@ -1,4 +1,4 @@
-## Exporting Scenes
+## Exporting Process
 
 One of the more difficult things to do when modding KM/Wrath has to do with working with the content of scenes. This page goes over how to export scenes for viewing locally via Unity.
 
