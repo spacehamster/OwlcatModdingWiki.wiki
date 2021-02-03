@@ -4,4 +4,4 @@ One of the more difficult things to do when modding KM/Wrath has to do with work
 
 Steps:
 1. Export the scene via utinyripper
-2. Use bepinex with the Runtime Unity Editor (https://github.com/ManlyMarco/RuntimeUnityEditor)
+2. Use bepinex [Link](https://github.com/BepInEx/BepInEx) with the Runtime Unity Editor [Link](https://github.com/ManlyMarco/RuntimeUnityEditor)
