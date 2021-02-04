@@ -15,3 +15,14 @@ harmony.PatchAll();
 Environment.SetEnvironmentVariable("MONOMOD_DMD_DUMP", "");
 ```
 
+# Debugging Kingmaker with DnSpy
+
+* Download the [dnSpy debug mono runtime](https://github.com/spacehamster/dnSpy-Unity-mono/releases/tag/2018.4.10)
+* Replace `C:\Program Files (x86)\Steam\steamapps\common\Pathfinder Kingmaker\MonoBleedingEdge\EmbedRuntime\mono-2.0-bdwgc.dll` with the dnspy debug `mono-2.0-bdwgc.dll`
+* Open DnSpy and start debugging.
+    * Either go to Debug -> Start Debugging and select Unity debug engine
+    * Or choose `Unity (Connect)` to start debugging after the game has already been started. dnSpy's mono.dll will look for an environment variable called `DNSPY_UNITY_DBG` (Unity with .NET 2.0-3.5 assemblies) or DNSPY_UNITY_DBG2 (Unity with .NET 4.x assemblies). 
+        * `--debugger-agent=transport=dt_socket,server=y,address=127.0.0.1:55555,suspend=n` or
+        * `--debugger-agent=transport=dt_socket,server=y,address=127.0.0.1:55555,suspend=n,no-hide-debugger` to enable detection of the debugger.
+
+ 
