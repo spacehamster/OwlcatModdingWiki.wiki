@@ -25,4 +25,4 @@ Environment.SetEnvironmentVariable("MONOMOD_DMD_DUMP", "");
         * `--debugger-agent=transport=dt_socket,server=y,address=127.0.0.1:55555,suspend=n` or
         * `--debugger-agent=transport=dt_socket,server=y,address=127.0.0.1:55555,suspend=n,no-hide-debugger` to enable detection of the debugger.
 
- 
+ ** Important note ** If dnSpy gives you garbled variables/other, it is highly suggested you try using [Ilspy](https://github.com/icsharpcode/ILSpy) - dnSpy and Ilspy are not perfect and in some cases one or the other might work better.
