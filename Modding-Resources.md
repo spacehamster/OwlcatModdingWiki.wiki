@@ -6,6 +6,15 @@
 # General Tools
 * Unity Mod Manager [Nexus](https://www.nexusmods.com/site/mods/21) [Github](https://github.com/newman55/unity-mod-manager) [Guides](https://wiki.nexusmods.com/index.php/Category:Unity_Mod_Manager) - Unity mod loader and manager
 * Harmony [Github](https://github.com/pardeike/Harmony) [Docs](https://harmony.pardeike.net/articles/intro.html) - Runtime C# patching library
+* [Assembly Publicizer](https://github.com/CabbageCrow/AssemblyPublicizer) - A commandline based tool to remove private and internal access modifiers
+* [Publicise](https://github.com/rwmt/Publicise) - A msbuild task based  tool to remove private and internal access modifiers
+
+# Asset Extractors
+* [AssetStudio](https://github.com/Perfare/AssetStudio) - Tool for exploring, extracting and exporting assets and assetbundles.
+* [UtinyRipper](https://github.com/mafaca/UtinyRipper) - Tool for extracting assets from serialized files (CAB-*, *.assets, *.sharedAssets, etc.) and assets bundles (*.unity3d, *.assetbundle, etc.) and conveting them into native Engine format.
+* [UtinyRipperExporter](https://github.com/spacehamster/UtinyRipperExporter) - A commandline interface for UtinyRipper that provides dummy shaders and stable scriptstub and shader guid exports.
+* [AssetTools.NET](https://github.com/nesrak1/AssetsTools.NET) - A .net library for reading and modifying unity assets and bundles based off of the AssetsTools library from UABE.
+* [UABE](https://community.7daystodie.com/topic/1871-unity-assets-bundle-extractor/) - Unity .assets and AssetBundle editor
 
 # Kingmaker Tools
 * [Kingmaker Blueprint Dump](https://github.com/spacehamster/KingmakerDataminer/releases/tag/blueprints) - Json dump of kingmaker blueprints
