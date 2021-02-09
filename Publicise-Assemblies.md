@@ -1,4 +1,4 @@
-Publicizing assemblies can allow you to access private types and members without using reflection by building your mod against libraries that have been modified to make their access modifiers public. Mods need to be marked unsafe to prevent runtime access violations at runtime as the game is expected to be running the original assembly with non-public access modifiers.
+Publicizing assemblies can allow you to access private types and members without using reflection by building your mod against libraries that have been modified to make their access modifiers public. Mods need to be marked unsafe to prevent runtime access violations as the game is expected to be running the original assembly with non-public access modifiers.
 
 * Install the [NuGet Package](https://www.nuget.org/packages/Aze.Publicise.MSBuild.Task/1.0.0).
 * Open the project's .csproj file and add
