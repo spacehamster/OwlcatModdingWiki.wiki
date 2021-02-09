@@ -7,7 +7,7 @@
 * Unity Mod Manager [Nexus](https://www.nexusmods.com/site/mods/21) [Github](https://github.com/newman55/unity-mod-manager) - Unity mod loader and manager
 * [Harmony](https://github.com/pardeike/Harmony) - Runtime C# patching library. Note: Comes bundled with UMM.
 * [Assembly Publicizer](https://github.com/CabbageCrow/AssemblyPublicizer) - A commandline based tool to remove private and internal access modifiers
-* [Publicise](https://github.com/rwmt/Publicise) - A msbuild task based  tool to remove private and internal access modifiers
+* [Publicise](https://github.com/AzeTheGreat/Publicise) - A msbuild task based  tool to remove private and internal access modifiers
 
 # Asset Extractors
 * [AssetStudio](https://github.com/Perfare/AssetStudio) - Tool for exploring, extracting and exporting assets and assetbundles.
