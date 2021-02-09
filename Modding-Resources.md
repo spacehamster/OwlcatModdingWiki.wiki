@@ -11,7 +11,7 @@
 
 # Asset Extractors
 * [AssetStudio](https://github.com/Perfare/AssetStudio) - Tool for exploring, extracting and exporting assets and assetbundles.
-* [UtinyRipper](https://github.com/mafaca/UtinyRipper) - Tool for extracting assets from serialized files (CAB-*, *.assets, *.sharedAssets, etc.) and assets bundles (*.unity3d, *.assetbundle, etc.) and conveting them into native Engine format.
+* [UtinyRipper](https://github.com/mafaca/UtinyRipper) - Tool for extracting assets from serialized files (CAB-\*, \*.assets, \*.sharedAssets, etc.) and assets bundles (\*.unity3d, \*.assetbundle, etc.) and conveting them into native Engine format.
 * [UtinyRipperExporter](https://github.com/spacehamster/UtinyRipperExporter) - A commandline interface for UtinyRipper that provides dummy shaders and stable scriptstub and shader guid exports.
 * [AssetTools.NET](https://github.com/nesrak1/AssetsTools.NET) - A .net library for reading and modifying unity assets and bundles based off of the AssetsTools library from UABE.
 * [UABE](https://community.7daystodie.com/topic/1871-unity-assets-bundle-extractor/) - Unity .assets and AssetBundle editor
