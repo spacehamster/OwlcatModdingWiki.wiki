@@ -24,7 +24,7 @@
 * [KingmakerHarmony2Template](https://github.com/thehambeard/KingmakerHarmony2Template) - Modding framework that bundles KingmakerModMaker and helpers.cs from COTW/EA
 
 # Guides
-[Unity Mod Manager Guides](https://wiki.nexusmods.com/index.php/Category:Unity_Mod_Manager)
-[Harmony 2.0 Wiki](https://harmony.pardeike.net/articles/intro.html)
-[Harmony 1.2 Wiki](https://github.com/pardeike/Harmony/wiki)
-[Introduction to Transpiling](https://gist.github.com/pardeike/c02e29f9e030e6a016422ca8a89eefc9)
+* [Unity Mod Manager Guides](https://wiki.nexusmods.com/index.php/Category:Unity_Mod_Manager)
+* [Harmony 2.0 Wiki](https://harmony.pardeike.net/articles/intro.html)
+* [Harmony 1.2 Wiki](https://github.com/pardeike/Harmony/wiki)
+* [Introduction to Transpiling](https://gist.github.com/pardeike/c02e29f9e030e6a016422ca8a89eefc9)
