@@ -4,8 +4,8 @@
 * [dotPeak](https://www.jetbrains.com/decompiler/)
 
 # General Tools
-* Unity Mod Manager [Nexus](https://www.nexusmods.com/site/mods/21) [Github](https://github.com/newman55/unity-mod-manager) [Guides](https://wiki.nexusmods.com/index.php/Category:Unity_Mod_Manager) - Unity mod loader and manager
-* Harmony [Github](https://github.com/pardeike/Harmony) [Docs](https://harmony.pardeike.net/articles/intro.html) - Runtime C# patching library
+* Unity Mod Manager [Nexus](https://www.nexusmods.com/site/mods/21) [Github](https://github.com/newman55/unity-mod-manager) - Unity mod loader and manager
+* [Harmony](https://github.com/pardeike/Harmony) - Runtime C# patching library. Note: Comes bundled with UMM.
 * [Assembly Publicizer](https://github.com/CabbageCrow/AssemblyPublicizer) - A commandline based tool to remove private and internal access modifiers
 * [Publicise](https://github.com/rwmt/Publicise) - A msbuild task based  tool to remove private and internal access modifiers
 
@@ -22,3 +22,9 @@
 * [Debug mono libraries](https://github.com/spacehamster/dnSpy-Unity-mono/releases/tag/2018.4.10) - Refer [Debugging](https://github.com/spacehamster/OwlcatModdingWiki/wiki/Debugging)
 * [Mac UMM Install guide](https://github.com/ThyWoof/UMM-MAC-PathFinderKingMaker)
 * [KingmakerHarmony2Template](https://github.com/thehambeard/KingmakerHarmony2Template) - Modding framework that bundles KingmakerModMaker and helpers.cs from COTW/EA
+
+# Guides
+[Unity Mod Manager Guides](https://wiki.nexusmods.com/index.php/Category:Unity_Mod_Manager)
+[Harmony 2.0 Wiki](https://harmony.pardeike.net/articles/intro.html)
+[Harmony 1.2 Wiki](https://github.com/pardeike/Harmony/wiki)
+[Introduction to Transpiling](https://gist.github.com/pardeike/c02e29f9e030e6a016422ca8a89eefc9)
