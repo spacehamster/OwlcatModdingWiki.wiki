@@ -3,7 +3,7 @@
 Generally, in order to edit blueprints in the game, the typical process is to use a postfix harmony patch after the point at which the game loads the blueprint library.
 
 Pathfinder WoR Example:
-```
+```C#
 [HarmonyPatch(typeof(ResourcesLibrary), "InitializeLibrary")]
         static class ResourcesLibrary_LoadLibrary_Patch
         {
