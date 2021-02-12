@@ -3,7 +3,8 @@
 Generally, in order to edit blueprints in the game, the typical process is to use a postfix harmony patch after the point at which the game loads the blueprint library.
 
 Pathfinder WoR Example:
-`[HarmonyPatch(typeof(ResourcesLibrary), "InitializeLibrary")]
+`
+[HarmonyPatch(typeof(ResourcesLibrary), "InitializeLibrary")]
         static class ResourcesLibrary_LoadLibrary_Patch
         {
             static void Postfix()
@@ -18,7 +19,8 @@ Pathfinder WoR Example:
                     Main.logger.Log("Error while patching library");
                 }
             }
-        }`
+        }
+`
 
 Once you are in the postfix, modifications made to blueprints will persist for the session, so if you do not want to replace original blueprints, you should copy before editing.
 
