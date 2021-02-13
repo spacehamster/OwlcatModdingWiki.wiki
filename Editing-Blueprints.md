@@ -20,7 +20,8 @@ static class ResourcesLibrary_LoadLibrary_Patch
 			// Return false here to prevent ResourcesLibrary.InitializeLibrary from being called twice 
 			// to prevent blueprints from being garbage collected.
 			return false;
-		} else
+		} 
+                else
 		{
 			return true;
 		}
