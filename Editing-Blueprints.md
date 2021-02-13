@@ -4,43 +4,42 @@ Generally, in order to edit blueprints in the game, the typical process is to us
 
 Pathfinder WoR Example:
 ```C#
-[HarmonyPatch(typeof(ResourcesLibrary), "InitializeLibrary")]
-        static class ResourcesLibrary_LoadLibrary_Patch
-        {
-            static bool Initialized;
-            static bool Prefix()
-            {
-                //Log stacktrace for debugging purposes
-                Main.Log($"ResourcesLibrary_LoadLibrary_Patch Called");
-                Main.Log(Environment.StackTrace);
-                if (Initialized)
-                {
-                    // When wrath first loads into the main menu InitializeLibrary is called by Kingmaker.GameStarter.
-                    // When loading into maps, Kingmaker.Runner.Start will call InitializeLibrary which will
-                    // clear the ResourcesLibrary.s_LoadedBlueprints cache which causes loaded blueprints to be garbage collected.
-                    // Return false here to prevent ResourcesLibrary.InitializeLibrary from being called twice 
-                    // to prevent blueprints from being garbage collected.
-                    return false;
-                } else
-                {
-                    return true;
-                }
-            }
-            static void Postfix()
-            {
-                Initialized = true;
-                try
-                {
-                    Main.logger.Log("Library patching initiated");
-                    EnemyReplacement.FixTest();
-                }
-                catch (Exception ex)
-                {
-                    Main.logger.Log("Error while patching library");
-                    Main.logger.Log(ex.ToString());
-                }
-            }
-        }
+static class ResourcesLibrary_LoadLibrary_Patch
+{
+	static bool Initialized;
+	static bool Prefix()
+	{
+		//Log stacktrace for debugging purposes
+		Main.Log($"ResourcesLibrary_LoadLibrary_Patch Called");
+		Main.Log(Environment.StackTrace);
+		if (Initialized)
+		{
+			// When wrath first loads into the main menu InitializeLibrary is called by Kingmaker.GameStarter.
+			// When loading into maps, Kingmaker.Runner.Start will call InitializeLibrary which will
+			// clear the ResourcesLibrary.s_LoadedBlueprints cache which causes loaded blueprints to be garbage collected.
+			// Return false here to prevent ResourcesLibrary.InitializeLibrary from being called twice 
+			// to prevent blueprints from being garbage collected.
+			return false;
+		} else
+		{
+			return true;
+		}
+	}
+	static void Postfix()
+	{
+		Initialized = true;
+		try
+		{
+			Main.logger.Log("Library patching initiated");
+			EnemyReplacement.FixTest();
+		}
+		catch (Exception ex)
+		{
+			Main.logger.Log("Error while patching library");
+			Main.logger.Log(ex.ToString());
+		}
+	}
+}
 ```
 
 Once you have set up the above, modifications made to blueprints will persist for the session, so if you do not want to replace original blueprints, you should copy before editing them.
