@@ -27,6 +27,7 @@ static class ResourcesLibrary_LoadLibrary_Patch
 	}
 	static void Postfix()
 	{
+                if(Initialized) return;
 		Initialized = true;
 		try
 		{
