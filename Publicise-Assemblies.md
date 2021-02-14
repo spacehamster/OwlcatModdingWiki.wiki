@@ -21,3 +21,5 @@ Publicizing assemblies can allow you to access private types and members by buil
       <Private>False</Private>
   </Reference>
 ```
+
+* Important Note: It is intended that you reference only the publicized assembly, or the protected one. Referencing both at the same time will cause interesting complaints in your IDE.
