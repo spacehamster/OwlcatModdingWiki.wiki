@@ -37,7 +37,7 @@ static class ResourcesLibrary_LoadLibrary_Patch
 		try
 		{
 			Main.logger.Log("Library patching initiated");
-			EnemyReplacement.FixTest();
+			DoSomethingHere.FixTest();
 		}
 		catch (Exception ex)
 		{
