@@ -50,6 +50,7 @@ static class ResourcesLibrary_LoadLibrary_Patch
 
 Once you have set up the above, modifications made to blueprints will persist for the session, so if you do not want to replace original blueprints, you should copy before editing them.
 
+
 # Editing Units
 Units are the NPCs and other actors in the game that have statistics. At their core, they have a brain, an inventory, and a fairly wide variety of other properties needed to function. Alongside that, they have a list of facts, and a componentsList that defines more details.
 
@@ -60,10 +61,37 @@ Generally you will usually:
 * Add or remove components from their componentList
 
 ## Modifying Core Values
+Modifying core values of a unit is quite simple - you can usually just directly access the value and replace it.
+```C#
+//Grab your Unit blueprint
+public static BlueprintUnit AasimarRedMask => ResourcesLibrary.TryGetBlueprint<BlueprintUnit>("20fcfa451598dfe48a2e90088effc766");
+//Change your Unit's dex stat
+AasimarRedMask.Dexterity = 28;
+```
+For other values, you can use dnspy/ilspy and decompile BlueprintUnit to see what types are accepted by different stats, and how they can be accessed. Note that protected fields and similar will need reflection to access, unless you have gone through the steps of creating and using a publicized assembly.
+
 
 ## Modifying Fact Arrays
+Fact arrays can include quite a wide number of things, from buffs to features and feats. Facts are "built-in" to the Unit and, in the example of pushing a spell in as a fact, the Unit will be able to use the spell an unlimited amount of times, similar to how SLAs work in PnP. The general process for adding things to the Fact Array looks something like:
+
+```C#
+BlueprintUnitFactReference[] refArr;
+refArr = Units.UnitYouAreModifying.AddFacts; // Copy the original AddFacts array of your Unit
+refArr = refArr.AddToArray(SomeFactFeatureBuffEtc.ToReference<BlueprintUnitFactReference>()); //Add a buff, feature.. whatever
+refArr = refArr.AddToArray(DR20.ToReference<BlueprintUnitFactReference>()); //Add some DR to the Unit
+Units.UnitYouAreModifying.m_AddFacts = refArr; //Publicized assembly allows us to directly push the updated array back into the AddFacts protected member.
+```
+
 
 ## Inventory Editing
+Similar to directly modifying stats, you can access the body of a Unit and change what it's wearing by simply going:
+
+```C#
+//Replace whatever is in the primary hand of your unit with a Longsword +4 (note that it takes a reference, so we need to go ToReference)
+//Again note that we do not need to use reflection because we have publicized the assembly
+Units.UnitYouWantToChange.Body.m_PrimaryHand = Equipment.Yaniel_Longsword4HolyAvenger.ToReference<BlueprintItemEquipmentHandReference>();
+```
+
 
 ## ComponentList Editing
 Components are things like the class levels a unit has (add feats, spells, etc... that come from it's class), working with it's tactical/army statistics (for the army battles), or a few other things.
