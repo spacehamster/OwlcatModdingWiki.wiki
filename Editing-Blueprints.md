@@ -50,6 +50,15 @@ static class ResourcesLibrary_LoadLibrary_Patch
 
 Once you have set up the above, modifications made to blueprints will persist for the session, so if you do not want to replace original blueprints, you should copy before editing them.
 
+Blueprints can be grabbed by using something like
+```C#
+public static T Get<T>(this LibraryScriptableObject library, String assetId) where T : BlueprintScriptableObject
+        {
+            //return (T)ResourcesLibrary.BlueprintsByAssetId[assetId]; //Kingmaker
+            return (T)ResourcesLibrary.TryGetBlueprint(assetId); // Wrath of the Righteous
+        }
+```
+After grabbing the blueprint asset, you can further edit it/duplicate/etc..
 
 # Editing Units
 Units are the NPCs and other actors in the game that have statistics. At their core, they have a brain, an inventory, and a fairly wide variety of other properties needed to function. Alongside that, they have a list of facts, and a componentsList that defines more details.
