@@ -2,7 +2,7 @@
 
 Line numbers in mod assemblies for kingmaker can be enabled with the following steps:
 * Build assemblies with portable debugging symbols
-* Download the [dnSpy debug mono runtime](https://github.com/spacehamster/dnSpy-Unity-mono/releases/tag/2018.4.10)
+* Download the dnSpy debug mono runtime: [2018.4.10 for kingmaker](https://github.com/spacehamster/dnSpy-Unity-mono/releases/tag/2018.4.10), [2019.4.0 for wrath](https://github.com/spacehamster/dnSpy-Unity-mono/releases/tag/2019.4.0)
 * Replace `C:\Program Files (x86)\Steam\steamapps\common\Pathfinder Kingmaker\MonoBleedingEdge\EmbedRuntime\mono-2.0-bdwgc.dll` with the dnspy debug `mono-2.0-bdwgc.dll`
 
 # Dumping patched functions to file
@@ -17,7 +17,7 @@ Environment.SetEnvironmentVariable("MONOMOD_DMD_DUMP", "");
 
 # Debugging Kingmaker with DnSpy
 
-* Download the [dnSpy debug mono runtime](https://github.com/spacehamster/dnSpy-Unity-mono/releases/tag/2018.4.10)
+* Download the dnSpy debug mono runtime: [2018.4.10 for kingmaker](https://github.com/spacehamster/dnSpy-Unity-mono/releases/tag/2018.4.10), [2019.4.0 for wrath](https://github.com/spacehamster/dnSpy-Unity-mono/releases/tag/2019.4.0)
 * Replace `C:\Program Files (x86)\Steam\steamapps\common\Pathfinder Kingmaker\MonoBleedingEdge\EmbedRuntime\mono-2.0-bdwgc.dll` with the dnspy debug `mono-2.0-bdwgc.dll`
 * Open DnSpy and start debugging.
     * Either go to Debug -> Start Debugging and select Unity debug engine
