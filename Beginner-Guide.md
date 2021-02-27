@@ -71,7 +71,7 @@ and then right click the file, select properties, and then enable `Copy if newer
 
 * The mod should now show up in the Unity Mod Manager screen at start up.
 
-  ![IngameScreen](main.assets\https://github.com/spacehamster/KingmakerModdingWiki/blob/master/Media/Beginner/IngameScreen.png)
+  ![IngameScreen](https://github.com/spacehamster/KingmakerModdingWiki/blob/master/Media/Beginner/IngameScreen.png)
 
 ## GUI and Settings
 
