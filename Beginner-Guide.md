@@ -26,7 +26,7 @@ The game uses a blueprint system to store data about game mechanics. Most mechan
 using UnityEngine;
 using UnityModManagerNet;
 using UnityEngine.UI;
-using Harmony12;
+using HarmonyLib;
 
 namespace MyFirstMod
 {
@@ -59,7 +59,6 @@ Set the contents to
   "Author": "username",
   "Version": "1.0.0",
   "ManagerVersion": "0.21.3",
-  "GameVersion": "2.0.8",
   "Requirements": [],
   "AssemblyName": "MyFirstMod.dll",
   "EntryMethod": "MyFirstMod.Main.Load"
@@ -103,7 +102,7 @@ and then right click the file, select properties, and then enable `Copy if newer
   using UnityEngine;
   using UnityModManagerNet;
   using UnityEngine.UI;
-  using Harmony12;
+  using HarmonyLib;
   
   namespace MyFirstMod
   {
@@ -168,7 +167,7 @@ The simplest way of using harmony is to call the PatchAll method, which scans th
 
 ```csharp
 using UnityModManagerNet;
-
+using HarmonyLib;
 namespace MyFirstMod
 {
     static class Main
@@ -177,7 +176,7 @@ namespace MyFirstMod
 
         static bool Load(UnityModManager.ModEntry modEntry)
         {
-            var harmony = Harmony12.HarmonyInstance.Create(modEntry.Info.Id);
+            var harmony = new Harmony(modEntry.Info.Id);
             harmony.PatchAll();
             return true;
         }
@@ -195,11 +194,12 @@ For the patch itself, patches can be located in any file in the mod.
 
 ```csharp
 using Kingmaker;
+using HarmonyLib;
 
 namespace MyFirstMod
 {
     //HarmonyPatch attribute allows PatchAll to find the patch
-    [Harmony12.HarmonyPatch(typeof(Player), "GetCustomCompanionCost")]
+    [HarmonyPatch(typeof(Player), "GetCustomCompanionCost")]
     static class Player_GetCustomCompanionCost_Patch
     {
         //Postfix must be spelt correctly to be applied
@@ -246,6 +246,7 @@ using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes;
 using System.Linq;
 using Kingmaker.Blueprints.Classes.Prerequisites;
+using HarmonyLib;
 
 namespace MyFirstMod
 {
@@ -255,7 +256,7 @@ namespace MyFirstMod
 
         static bool Load(UnityModManager.ModEntry modEntry)
         {
-            var harmony = Harmony12.HarmonyInstance.Create(modEntry.Info.Id);
+            var harmony = new Harmony(modEntry.Info.Id);
             harmony.PatchAll();
             return true;
         }
@@ -271,7 +272,7 @@ namespace MyFirstMod
         /// LibraryScriptableObject.LoadDictionary to be able to make our modifications as
         /// soon as the blueprints have loaded.
         /// </summary>
-        [Harmony12.HarmonyPatch(typeof(LibraryScriptableObject), "LoadDictionary")]
+        [HarmonyPatch(typeof(LibraryScriptableObject), "LoadDictionary")]
         static class LibraryScriptableObject_LoadDictionary_Patch
         {
             static bool loaded = false;
