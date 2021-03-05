@@ -16,19 +16,19 @@ harmony.PatchAll();
 Environment.SetEnvironmentVariable("MONOMOD_DMD_DUMP", "");
 ```
 # Debugging with Visual Studio
-The game directory will be noted as <GameDir>. By Default it is C:\Program Files (x86)\Steam\steamapps\common\Pathfinder Kingmaker for kingmaker and C:\Program Files (x86)\Steam\steamapps\common\Pathfinder Second Adventure Demo for wrath of the righteous.
+The game directory will be noted as [GameDir]. By Default it is C:\Program Files (x86)\Steam\steamapps\common\Pathfinder Kingmaker for kingmaker and C:\Program Files (x86)\Steam\steamapps\common\Pathfinder Second Adventure Demo for wrath of the righteous.
 * Go https://unity3d.com/get-unity/download/archive download and install the correct version of unity. 2018.4.10 for kingmaker and 2019.4.0 for wrath. 
 * Either install unity or unpack the installer with 7zip.
-* Navigate to `[UnityFolder]\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations\win64_development_mono\` and opy UnityPlayer.dll and WinPixEventRuntime.dll to <GameDir> and overwrite it.
-* Use text editor open <GameDir>\Kingmaker_Data\boot.config and add:
+* Navigate to `[UnityFolder]\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations\win64_development_mono\` and opy UnityPlayer.dll and WinPixEventRuntime.dll to [GameDir] and overwrite it.
+* Use text editor open [GameDir]\Kingmaker_Data\boot.config and add:
 ```
 wait-for-managed-debugger=1
 player-connection-debug=1
 ```
 * Ensure Visual Studio 2019 is installed and contains .NET desktop development workload and Visual Studio Tools for Unity component. The Game development with Unity workload or the Unity Hub component is not required. Modifying workloads and components of an existing Visual Studio install can be done with Tools -> Get Tools and Features.
 * Build assemblies with portable debugging symbols by opening project properties in the visual studio solution, navigating to build, opening the advanced tab and selecting `portable` from the debugging information dropdown.
-* Rebuild the mod and copy both the .dll and pdb to <GameDir>/Mods/<ModName>/
-* Run <GameDir>/Kingmaker.exe, then you will see a dialog with message "You can attach a managed debugger now if you want"
+* Rebuild the mod and copy both the .dll and pdb to [GameDir]/Mods/[ModName]/
+* Run [GameDir]/Kingmaker.exe, then you will see a dialog with message "You can attach a managed debugger now if you want"
 * Go to Visual Studio 2019, click menu Debug/Attach Unity Debugger
 A "Select Unity instance" dialog will show you some thing like..
 ```
