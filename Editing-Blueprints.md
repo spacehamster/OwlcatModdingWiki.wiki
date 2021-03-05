@@ -8,14 +8,12 @@ Generally, in order to edit blueprints in the game, the typical process is to us
 
 Pathfinder WoR Example:
 ```C#
-static class ResourcesLibrary_LoadLibrary_Patch
+[HarmonyPatch(typeof(ResourcesLibrary), "InitializeLibrary")]
+static class ResourcesLibrary_InitializeLibrary_Patch
 {
 	static bool Initialized;
 	static bool Prefix()
 	{
-		//Log stacktrace for debugging purposes
-		Main.Log($"ResourcesLibrary_LoadLibrary_Patch Called");
-		Main.Log(Environment.StackTrace);
 		if (Initialized)
 		{
 			// When wrath first loads into the main menu InitializeLibrary is called by Kingmaker.GameStarter.
