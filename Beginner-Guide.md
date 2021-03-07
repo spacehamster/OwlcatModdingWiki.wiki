@@ -177,8 +177,14 @@ namespace MyFirstMod
 
         static bool Load(UnityModManager.ModEntry modEntry)
         {
+            modEntry.OnToggle = OnToggle
             var harmony = new Harmony(modEntry.Info.Id);
             harmony.PatchAll();
+            return true;
+        }
+        static bool OnToggle(UnityModManager.ModEntry modEntry, bool value)
+        {
+            Enabled = value;
             return true;
         }
     }
@@ -200,6 +206,7 @@ namespace MyFirstMod
         //Postfix must be spelt correctly to be applied
         static void Postfix(ref int __result)
         {
+            if(!Main.Enabled) return;
             // Harmony parameters are determined by name, __result 
             // is the current cost of the mercenary. Because it is a 
             // ref parameter, we can modify it's value
