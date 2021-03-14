@@ -4,11 +4,11 @@ Publicizing assemblies can allow you to access private types and members by buil
 * Open the project's .csproj file and add
 ```xml
   <PropertyGroup>
-    <KingmakerInstallDir Condition=" '$(KingmakerInstallDir)' == '' ">C:\Program Files (x86)\Steam\steamapps\common\Pathfinder Kingmaker</KingmakerInstallDir>
+    <InstallDir Condition=" '$(InstallDir)' == '' ">C:\Program Files (x86)\Steam\steamapps\common\Pathfinder Kingmaker</InstallDir>
   </PropertyGroup>
   <Target Name="Publicise" AfterTargets="Clean">
     <ItemGroup>
-      <PubliciseInputAssemblies Include="$(KingmakerInstallDir)\Kingmaker_Data\Managed\Assembly-CSharp.dll" />
+      <PubliciseInputAssemblies Include="$(InstallDir)\Kingmaker_Data\Managed\Assembly-CSharp.dll" />
     </ItemGroup>
     <Publicise InputAssemblies="@(PubliciseInputAssemblies)" OutputPath="$(SolutionDir)lib/" PubliciseCompilerGenerated="true" />
   </Target>
