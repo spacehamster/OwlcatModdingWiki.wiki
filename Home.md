@@ -1,4 +1,4 @@
-Welcome to the Kingmaker Modding wiki!
+Welcome to the Owlcat Games Modding wiki!
 
 * [Beginner Mod Tutorial](https://github.com/spacehamster/OwlcatModdingWiki/wiki/Beginner-Guide) - Guide to creating a basic first project.
 
