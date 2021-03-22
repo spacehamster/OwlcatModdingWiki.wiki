@@ -179,7 +179,7 @@ namespace MyFirstMod
         {
             modEntry.OnToggle = OnToggle
             var harmony = new Harmony(modEntry.Info.Id);
-            harmony.PatchAll();
+            harmony.PatchAll(Assembly.GetExecutingAssembly());
             return true;
         }
         static bool OnToggle(UnityModManager.ModEntry modEntry, bool value)
@@ -259,7 +259,7 @@ namespace MyFirstMod
         static bool Load(UnityModManager.ModEntry modEntry)
         {
             var harmony = new Harmony(modEntry.Info.Id);
-            harmony.PatchAll();
+            harmony.PatchAll(Assembly.GetExecutingAssembly());
             return true;
         }
 
