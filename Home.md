@@ -1,4 +1,4 @@
-Welcome to the Owlcat Games Modding wiki!
+Welcome to the Owlcat Games Modding wiki! This wiki is no longer maintained, refer https://github.com/WittleWolfie/OwlcatModdingWiki/wiki for latest wiki.
 
 * [Beginner Mod Tutorial](https://github.com/spacehamster/OwlcatModdingWiki/wiki/Beginner-Guide) - Guide to creating a basic first project.
 
